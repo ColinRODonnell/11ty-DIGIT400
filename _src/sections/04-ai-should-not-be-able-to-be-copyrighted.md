@@ -1,8 +1,8 @@
 ---
 title: AI Should NOT be able to be Trained with Copyrighted Material
 order: 4
-image: img/deny.png
-image_alt: Deny Stamp
+image: img/red.png
+image_alt: Deny Red AI
 ---
 <section class="text">
 AI companies should not be able to use copyrighted works to train their systems without permission because it takes advantage of the original creators work without compensating them. 

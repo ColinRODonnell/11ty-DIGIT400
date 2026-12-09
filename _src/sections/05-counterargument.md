@@ -1,8 +1,8 @@
 ---
 title: AI Should be able to be Trained with Copyrighted Material
 order: 5
-image: img/approve.png
-image_alt: Approve Stamp
+image: img/green.png
+image_alt: Approve Green AI 
 ---
 <section class="text">
 AI companies should be allowed to train their systems using copyrighted material under fair use law. According to many articles, this will encourage innovation while still protecting the rights of original creators. AI training involves analyzing large amounts of information to identify patterns and generate new content. For example, AI can learn from thousands of images to develop new ways of generating artwork rather than simply copying one specific image from one specific creator. 
