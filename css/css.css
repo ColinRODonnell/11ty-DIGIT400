@@ -169,4 +169,9 @@ section.text {
 .section-image {
     width: 500px;
     height: auto;
+    transition: transform 0.4s ease;
+}
+
+.section-image:hover {
+    transform: scale(1.09);
 }
