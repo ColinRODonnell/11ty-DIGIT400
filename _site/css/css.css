@@ -1,7 +1,21 @@
+
+:root {
+    --midnight-navy: #172B4D;
+    --steel-blue: #365B83;
+    --muted-blue: #829DBB;
+    --ice-blue: #E4EDF5;
+    --cloud-white: #F4F7FA;
+    --charcoal: #27313D;
+    --white: #FFFFFF;
+}
+/*Taken from my professional portfolio */
+html {
+    scroll-behavior: smooth;
+}
 body {
     font-family: 'Inter', 'Segoe UI', sans-serif;
-    background-color: #ffffff;
-    color: #29252e;
+    background-color: var(--cloud-white);
+    color: var(--charcoal);
     margin: 40px;
     line-height: 1.7;
 }
@@ -14,46 +28,48 @@ h1, h2, h3 {
 }
 
 h1 {
-    color: #63358a;
+    color: var(--midnight-navy);
     font-size: 2.8rem;
     margin-bottom: 20px;
-    border-bottom: 3px solid #eee7f5;
+    border-bottom: 3px solid var(--ice-blue);
     padding-bottom: 10px;
 }
 
 h2 {
-    color: #75469a;
+    color: var(--steel-blue);
     font-size: 2.1rem;
     margin-top: 35px;
 }
 
 h3 {
-    color: #8055a3;
+    color: var(--steel-blue);
     font-size: 1.4rem;
 }
-/* <p> - CRO */
+
+/* Paragraphs */
 p {
     font-size: 17px;
     line-height: 1.8;
-    color: #333333;
+    color: var(--charcoal);
 }
 
 /* Links */
 a {
-    color: #542078;
+    color: var(--steel-blue);
     text-decoration: none;
     font-weight: 600;
 }
 
 a:hover {
-    color: #9466bd;
+    color: var(--midnight-navy);
     text-decoration: underline;
 }
 
+/* Filter buttons */
 .filters button {
-    background-color: #f5f0fa;
-    color: #542078;
-    border: 1px solid #d8c9e7;
+    background-color: var(--ice-blue);
+    color: var(--midnight-navy);
+    border: 1px solid var(--muted-blue);
     border-radius: 6px;
     padding: 10px 16px;
     margin: 5px;
@@ -64,11 +80,13 @@ a:hover {
 
 .filters button:hover,
 .filters button.on {
-    background-color: #63358a;
-    color: white;
+    background-color: var(--midnight-navy);
+    color: var(--white);
+    border-color: var(--midnight-navy);
     font-weight: bold;
 }
 
+/* Topic images */
 .topic img {
     width: 200px;
     height: 200px;
@@ -76,44 +94,30 @@ a:hover {
     max-width: 14rem;
     margin: 0.5rem;
     border-radius: 8px;
-    box-shadow: 0 3px 10px rgba(50, 20, 70, 0.10);
+    box-shadow: 0 3px 10px rgba(23, 43, 77, 0.10);
 }
 
+/* Lists */
 li {
     margin-bottom: 8px;
 }
 
-
 hr {
     border: none;
-    border-top: 1px solid #eee7f5;
+    border-top: 1px solid var(--ice-blue);
     margin: 30px 0;
 }
 
 /* Footer */
 footer {
-    border-top: 2px solid #eee7f5;
+    border-top: 2px solid var(--ice-blue);
     margin-top: 50px;
     padding-top: 20px;
-    color: #75469a;
+    color: var(--steel-blue);
     font-size: 14px;
 }
 
-@media (max-width: 600px) {
-    body {
-        margin: 20px;
-    }
-
-    h1 {
-        font-size: 2rem;
-    }
-
-    nav ul {
-        flex-direction: column;
-        gap: 10px;
-    }
-}
-/* Container for the why this issue matters thing - CRO */
+/* Art comparison */
 .art-comparison {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -123,11 +127,11 @@ footer {
 
 .art-example {
     margin: 0;
-    background-color: #ffffff;
-    border: 1px solid #eee7f5;
+    background-color: var(--white);
+    border: 1px solid var(--ice-blue);
     border-radius: 10px;
     overflow: hidden;
-    box-shadow: 0 3px 12px rgba(50, 20, 70, 0.08);
+    box-shadow: 0 3px 12px rgba(23, 43, 77, 0.08);
 }
 
 .art-example img {
@@ -144,7 +148,7 @@ footer {
 .art-example h3 {
     margin-top: 0;
     margin-bottom: 8px;
-    color: #63358a;
+    color: var(--midnight-navy);
 }
 
 .art-example p {
@@ -152,20 +156,17 @@ footer {
     margin-bottom: 0;
 }
 
-@media (max-width: 600px) {
-    .art-comparison {
-        grid-template-columns: 1fr;
-    }
-}
-
+/* Text stuffs */
 section.text {
-    background-color: #ffffff;
+    background-color: var(--white);
     border-radius: 12px;
     padding: 25px;
-    border: 1px solid #eee7f5;
-    box-shadow: 0 3px 12px rgba(50, 20, 70, 0.08);
+    border: 1px solid var(--ice-blue);
+    box-shadow: 0 3px 12px rgba(23, 43, 77, 0.08);
     margin-bottom: 30px;
 }
+
+/* Section images */
 .section-image {
     width: 500px;
     height: auto;
@@ -174,4 +175,50 @@ section.text {
 
 .section-image:hover {
     transform: scale(1.09);
+}
+
+
+@media (max-width: 600px) {
+    body {
+        margin: 20px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .art-comparison {
+        grid-template-columns: 1fr;
+    }
+}
+.lion-image {
+    border: 3px solid #D1D5DB;
+    border-radius: 12px;
+    padding: 6px;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 12px rgba(39, 49, 61, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.lion-image:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 18px rgba(23, 43, 77, 0.2);
+}
+/*taken from my actual professional portfolio */
+.social {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.0rem;
+  margin: 0.5rem 0 0;
+  padding: 0;
+}
+
+.linkedin-icon {
+    transform: translateY(-7px);
 }
